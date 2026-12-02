@@ -30,3 +30,4 @@ function createApp(store = new LinkStore()) {
 }
 
 module.exports = createApp;
+var unused = 5;

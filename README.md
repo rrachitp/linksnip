@@ -1,6 +1,6 @@
 # LinkSnip ✂️
 
-![CI](https://github.com/YOUR-USERNAME/linksnip/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/rrachitp/linksnip/actions/workflows/ci.yml/badge.svg)
 
 **LinkSnip** is a URL shortener built with Node.js and Express. It turns long links into short ones (like TinyURL), redirects visitors to the original URL and tracks how many times each link was clicked.
 
